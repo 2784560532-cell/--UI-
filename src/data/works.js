@@ -150,9 +150,11 @@ export const allWorks = [
     category: "APP Design",
     thumbnail: `${mingdianModelGifPath}/thumb.png`,
     detailImages: [
-      "2.gif", "3.gif", "3.1.gif", "4.gif", "4.22-2-调整.gif", "5.gif", "7.gif",
-      "8.gif", "9.gif", "10.gif", "10.1.gif", "11.gif", "11.1.gif", "11.2.gif",
-      "11.3.gif", "11.4.gif", "11.5.gif", "11.6.gif", "11.7.gif", "11.8.gif", "11.9.gif",
+      "1.webp", "2.gif", "3.gif", "4.gif", "5.webp", "6.webp", "7.webp", "8.webp",
+      "9.webp", "10.webp", "11.webp", "12.webp", "13.webp", "14.webp", "15.webp",
+      "16.webp", "17.webp", "18.webp", "19.webp", "20.webp", "21.gif", "22.webp",
+      "23.webp", "24.gif", "25.webp", "26.webp", "27.gif", "28.gif", "29.gif",
+      "30.webp", "31.webp",
     ].map((file) => `${mingdianModelGifPath}/${file}`),
   },
   {

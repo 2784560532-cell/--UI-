@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.local-assets/
+*.log
+implementation-*.png
+header-mask-check.png
+header-frosted-check.png
